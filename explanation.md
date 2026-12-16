@@ -332,10 +332,12 @@ Logging out and back in, or restarting Jenkins, applies the Docker group change.
 3. Repository URL: `https://github.com/RajendraMutyala/Jenkins-projects.git`
 4. Branch: `*/main`
 5. Script path: `Jenkinsfile`
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 5 07 25 PM" src="https://github.com/user-attachments/assets/4d7b307d-e108-4a0b-b4c2-13998171db7c" />
 
 ### 4. Run the Build
 
 Click **Build Now**. The console should show the clone, Maven build, Docker build, container start, and a successful cURL response.
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 5 35 52 PM" src="https://github.com/user-attachments/assets/047608da-9aba-41f9-a435-642a564d5f03" />
 
 ### 5. Open the Application
 
@@ -344,6 +346,7 @@ http://YOUR_SERVER_PUBLIC_IP:8081
 ```
 
 You should see the welcome page with "Hello there, welcome to jenkins".
+<img width="1440" height="900" alt="Screenshot 2026-10-22 at 7 55 17 PM" src="https://github.com/user-attachments/assets/3c024a89-75d5-4b01-90b7-a3095e2b1286" />
 
 ---
 
